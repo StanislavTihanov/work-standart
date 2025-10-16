@@ -1,0 +1,53 @@
+/*----------------------------------masonry--------------------------------*/
+.masonry {
+        display: flex;
+        gap: 15px 10px;
+        flex-direction: column;
+        flex-wrap: wrap;
+        &::before,
+        &::after {
+            content: '';
+            flex-basis: 100%;
+            order: 5;
+            width: 0;
+        }
+        @media (max-width: 1105px) {
+            margin-right: -15px;
+       }
+        @media (max-width: 768px) {
+            margin-right: 0px;
+       }
+
+    &__block {
+        background-color: var(--color-white);
+        padding: 20px;
+        border: 1px solid rgba(0, 0, 0, 0.07);
+        border-radius: 11px;
+        width: calc(100% / 4 - 15px); // 4 колонки вместо 3
+        &:nth-child(4n + 1) { order: 1; }
+        &:nth-child(4n + 2) { order: 2; }
+        &:nth-child(4n + 3) { order: 3; }
+        &:nth-child(4n) { order: 4; }
+        
+    @media (max-width: 1200px) {
+        width: calc(100% / 3 - 15px); // 3 колонки
+        &:nth-child(3n + 1) { order: 1; }
+        &:nth-child(3n + 2) { order: 2; }
+        &:nth-child(3n) { order: 3; }
+    }
+
+    @media (max-width: 992px) {
+        width: calc(100% / 2 - 15px); // 2 колонки
+        &:nth-child(2n + 1) { order: 1; }
+        &:nth-child(2n) { order: 2; }
+    }
+
+    @media (max-width: 768px) {
+        width: 100%; // 1 колонка
+        &:nth-child(n) { order: unset; } // сбрасываем все order
+    }
+        
+    }
+}
+
+/*----------------------------------masonry--------------------------------*/

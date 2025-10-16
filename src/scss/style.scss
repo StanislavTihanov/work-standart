@@ -1,0 +1,47 @@
+// Abstracts
+@import 'abstracts/variables';
+@import 'abstracts/mixins';
+@import 'abstracts/functions';
+
+// Base
+@import 'base/fonts';
+@import 'base/reset';
+@import 'base/typography';
+@import 'base/global';
+
+// Components
+@import 'components/accordion';
+@import 'components/blockquote';
+@import 'components/breadcrumbs';
+@import 'components/burger';
+@import 'components/buttons';
+@import 'components/card';
+@import 'components/checkbox';
+@import 'components/form';
+@import 'components/language';
+@import 'components/masonry';
+@import 'components/menu';
+@import 'components/pagination';
+@import 'components/popup';
+@import 'components/radio';
+@import 'components/search';
+@import 'components/select';
+@import 'components/sliders';
+@import 'components/spoiler';
+@import 'components/tabs';
+
+// Layouts
+@import 'layouts/header';
+@import 'layouts/footer';
+@import 'layouts/hero';
+@import 'layouts/about';
+@import 'layouts/contacts';
+@import 'layouts/advantages';
+@import 'layouts/reviews';
+@import 'layouts/services';
+
+// Pages
+@import 'pages/home';
+@import 'pages/about-page';
+@import 'pages/contact-page';
+@import 'pages/blog';

@@ -1,0 +1,338 @@
+
+<!----------------------------------------------------поиск-->
+  <div class="search">
+      <div class="search__box">
+        <div class="search__block">
+          <div class="search__window">
+            <label class="search__label">
+              <img src="images/search.svg" alt="search icon">
+              <span class="search__text">Поиск</span>
+              <input class="search__input" type="text">
+            </label>
+          </div>
+        </div>
+        <button class="search__btn">
+          <img src="images/search.svg" alt="search icon">
+        </button>
+      </div>
+  </div>
+<!------------------------------------------------------поиск-->
+  
+<!------------------------------------------------------таймер-->
+  <h2 id="countdown">10:00:00:00</h2>
+<!------------------------------------------------------таймер-->
+
+<!------------------------------------------------------хлебные крошки-->
+  <div class="breadcrumbs">
+    <ul class="breadcrumbs__list" itemscope itemtype="http://schema.org/BreadcrumbList">
+      <li class="breadcrumbs__item" itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+        <a itemprop="item" href="#" class="breadcrumbs__item_link">
+          <span itemprop="name">Главная</span>
+        </a>
+        <meta itemprop="position" content="1"/>
+      </li>
+      <li class="breadcrumbs__item" itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+        <a itemprop="item" href="#" class="breadcrumbs__item_link">
+          <span itemprop="name">Каталог</span>
+        </a>
+        <meta itemprop="position" content="2"/>
+      </li>
+      <li class="breadcrumbs__item" itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+        <span itemprop="name">Карточка</span>
+        <meta itemprop="position" content="3"/>
+      </li>
+    </ul>
+  </div>
+<!------------------------------------------------------хлебные крошки-->
+  
+<!------------------------------------------------------preloader-->
+  <div class="preloader" id="preloader">
+    <div class="preloader__loader">
+      <div class="preloader__loading">
+        <div class="loading">
+          <div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+<!------------------------------------------------------preloader-->
+  
+<!------------------------------------------------------слайдер-->
+  <div class="slider">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+      </div>
+    </div>
+  
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>
+<!------------------------------------------------------слайдер-->
+  
+<!------------------------------------------------------Появление большего контента-->
+  <div class="spoiler">
+    <input class="spoiler__checkbox" type="checkbox" id="sp">
+    <div class="spoiler__body">
+      <div class="spoiler__preview">Это длинный текст...</div>
+      <div class="spoiler__content">Это длинный текст, которвый мы хотим скрыть</div>
+    </div>
+    <label class="spoiler__label" for="sp"></label>
+  </div>
+<!------------------------------------------------------Появление большего контента-->
+
+<!------------------------------------------------------сортировка по атрибутам-->
+  <div class="filtermenu">
+    <ul class="filtermenu__list">
+      <li class="filtermenu__item show" data-filter="01">описание</li>
+      <li class="filtermenu__item" data-filter="02">характеристики</li>
+      <li class="filtermenu__item" data-filter="03">комплектация</li>
+      <li class="filtermenu__item" data-filter="04">документация</li>
+    </ul>
+    <div class="filtermenu__container">
+      <div class="post 01">
+        
+      </div>
+      <div class="post 02">
+        
+      </div>
+      <div class="post 03">
+        
+      </div>
+      <div class="post 04">
+        
+      </div>
+    </div>
+  </div>
+<!------------------------------------------------------сортировка по атрибутам-->
+  
+<!------------------------------------------------------форма обратной связи-->
+    <form class="form" action="send.php" method="POST" enctype="multipart/form-data" id="form" aria-label="Контактная форма" novalidate>
+      <div class="form__item">
+        <label class="form__label" for="formName">Имя*</label>
+        <input class="form__input _req" id="formName" type="text" name="name" aria-required="true" aria-describedby="name-error" aria-invalid="false">
+        <span id="name-error" class="form__error" aria-live="polite" role="alert">Заполните поле</span>
+      </div>
+      <div class="form__item">
+        <label class="form__label" for="formEmail">Email*</label>
+        <input class="form__input _req _email" id="formEmail" type="email" name="email" aria-required="true" aria-describedby="email-error" aria-invalid="false">
+        <span id="email-error" class="form__error" aria-live="polite" role="alert">Заполните поле</span>
+      </div>
+      <div class="form__item">
+        <label class="form__label" for="formNumber">Телефон*</label>
+        <input class="form__input _req _number" id="formNumber" type="tel" name="number" aria-required="true" aria-describedby="number-error" aria-invalid="false">
+        <span id="number-error" class="form__error" aria-live="polite" role="alert">Заполните поле</span>
+      </div>
+      <div class="form__item">
+        <div class="checkbox">
+          <input class="checkbox__input _req" id="formAgreement" type="checkbox" name="agreement" checked aria-required="true" aria-describedby="agreement-error">
+          <label class="checkbox__label" for="formAgreement">
+            <span class="checkbox__text">Согласие на обработку <a href="policy.html">персональных данных</a></span>
+          </label>
+        </div>
+        <span id="agreement-error" class="form__error" aria-live="polite" role="alert">Необходимо ваше согласие</span>
+      </div>
+      <button class="form__button" type="submit">Отправить</button>
+    </form>
+<!------------------------------------------------------форма обратной связи-->
+  
+<!------------------------------------------------------popup-->
+  <a class="popup-link" href="#popup" role="button" aria-haspopup="dialog" aria-controls="popup" onclick="openMyPopup()">Открытие popup</a>
+  
+  <div class="popup" id="popup" role="dialog" aria-modal="true" aria-labelledby="popup-title" aria-describedby="popup-description" aria-hidden="true">
+    <div class="popup__body">
+      <div class="popup__content">
+        <button class="popup__close close-popup" aria-label="Закрыть модальное окно">
+          <span aria-hidden="true">+</span>
+        </button>
+        <div class="popup__block">
+          
+        </div>
+      </div>
+    </div>
+    <div class="popup__overlay" aria-hidden="true"></div>
+  </div>
+<!------------------------------------------------------popup-->
+  
+<!------------------------------------------------------dropdown-select-->
+  <div class="dropdown">
+    <button class="dropdown__button">Select 1</button>
+    <ul class="dropdown__list">
+      <li class="dropdown__item" data-value="1">Select 1</li>
+      <li class="dropdown__item" data-value="2">Select 2</li>
+      <li class="dropdown__item" data-value="3">Select 3</li>
+      <li class="dropdown__item" data-value="4">Select 4</li>
+    </ul>
+    <input type="text" name="select-category" value="" class="dropdown__input-hidden">
+  </div>
+  
+  <div class="select">
+    <select class="select">
+      <option class="select__option" value="1">Market</option>
+      <option class="select__option" value="2">Market 2</option>
+      <option class="select__option" value="3">Market 3</option>
+    </select>
+  </div>
+<!------------------------------------------------------dropdown-select-->
+  
+<!------------------------------------------------------checkbox-->
+  <div class="checkbox">
+    <input class="checkbox__input _req" id="formAgreement" type="checkbox" name="agreement">
+    <label class="checkbox__label" for="formAgreement">
+      <span class="checkbox__text">Я принимаю <a class="form__link" href="policy.html">политику конфиденциальности</a></span>
+    </label>
+  </div>
+<!------------------------------------------------------checkbox-->
+  
+<!------------------------------------------------------radio-buttons-->
+  <div class="radio-buttons">
+    <label class="radio-button">
+      <input type="radio" name="option-1" value="1"/>
+      <span class="custom-radio"></span>
+      <span class="label-text">Spot Affiliate</span>
+    </label>
+    <label class="radio-button">
+      <input type="radio" name="option-1" value="2" />
+      <span class="custom-radio"></span>
+      <span class="label-text">Futures Affiliate</span>
+    </label>
+  </div>
+<!------------------------------------------------------radio-buttons-->
+  
+<!------------------------------------------------------Accordion-->
+  <div class="accordion">
+    <div class="accordion__block">
+    <details class="accordion__details" name="faq">
+      <summary class="accordion__summary">
+        <span class="accordion__title" role="term" aria-details="faq-1">
+          Вопрос 1
+        </span>
+      </summary>
+    </details>
+    <div class="accordion__content" id="faq-1" role="definition">
+      <div class="accordion__content_body">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque aperiam provident alias 
+          incidunt voluptatem esse omnis tempora laudantium quod non rem nam, dolore similique, 
+          accusamus odio veniam accusantium? Beatae, dignissimos.
+          incidunt voluptatem esse omnis tempora laudantium quod non rem nam, dolore similique, 
+          accusamus odio veniam accusantium? Beatae, dignissimos.</p>
+      </div>
+    </div>
+    </div>
+    <div class="accordion__block">
+    <details class="accordion__details" name="faq">
+      <summary class="accordion__summary">
+        <span class="accordion__title" role="term" aria-details="faq-2">
+          Вопрос 2
+        </span>
+      </summary>
+    </details>
+    <div class="accordion__content" id="faq-2" role="definition">
+      <div class="accordion__content_body">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque aperiam provident alias 
+          incidunt voluptatem esse omnis tempora laudantium quod non rem nam, dolore similique, 
+          accusamus odio veniam accusantium? Beatae, dignissimos.</p>
+      </div>
+    </div>
+    </div>
+    <div class="accordion__block">
+    <details class="accordion__details" name="faq">
+      <summary class="accordion__summary">
+        <span class="accordion__title" role="term" aria-details="faq-3">
+          Вопрос 3
+        </span>
+      </summary>
+    </details>
+    <div class="accordion__content" id="faq-3" role="definition">
+      <div class="accordion__content_body">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque aperiam provident alias 
+          incidunt voluptatem esse omnis tempora laudantium quod non rem nam, dolore similique, 
+          accusamus odio veniam accusantium? Beatae, dignissimos.</p>
+      </div>
+    </div>
+    </div>
+  </div>
+<!------------------------------------------------------Accordion-->
+  
+<!-----------------------------------------------------Tabs-->
+<!--------------------чистый css---------------------------------Tabs-->
+  <div class="tabs">
+    <input type="radio" name="tabs" id="tab-1" checked>
+    <input type="radio" name="tabs" id="tab-2">
+    <input type="radio" name="tabs" id="tab-3">
+    <div class="tab-labels">
+      <label class="tab-label" for="tab-1">Refer a Friend</label>
+      <label class="tab-label" for="tab-2">Friend Do Trading</label>
+      <label class="tab-label" for="tab-3">Earn Rewards</label>
+    </div>
+    <div class="tab-content content-1">
+      <div class="number">
+        <span>01.</span>
+       </div>
+    </div>
+    <div class="tab-content content-2">
+      <div class="number">
+        <span>02.</span>
+       </div>
+    </div>
+    <div class="tab-content content-3">
+      <div class="number">
+        <span>03.</span>
+       </div>
+    </div>
+  </div>
+<!--------------------чистый css---------------------------------Tabs-->
+
+<!--------------------js---------------------------------Tabs-->
+  <div class="tabs">
+    <div class="tabs__nav">
+      <button class="tabs-button active-tab" type="button">Кнопка 1</button>
+      <button class="tabs-button" type="button">Кнопка 2</button>
+      <button class="tabs-button" type="button">Кнопка 3</button>
+    </div>
+    <div class="tabs__inner">
+      <div class="tabs__content active-tab"">
+        <p>quae officia accusamus rem eum?quae</p>
+      </div>
+      <div class="tabs__content">
+        <p>quae officia accusamus rem eum? <br> quae officia accusamus rem eum?</p>
+      </div>
+      <div class="tabs__content">
+        <p>quae officia accusamus rem eum? <br>quae officia accusamus rem eum? <br>quae officia accusamus rem eum? </p>
+      </div>
+    </div>
+  </div>
+<!--------------------js---------------------------------Tabs-->
+<!-----------------------------------------------------Tabs-->
+
+<!-----------------------------------------------------Masonry-->
+  <div class="masonry">
+    <div class="masonry__block">
+      1 Lorem ipsum dolor sit amet consectetur, adipisicing elit. Itaque, porro ut assumenda id odit debitis amet voluptates eum iure ducimus odio adipisci nihil cumque illum. Eum dicta quisquam enim laboriosam!
+    </div>
+    <div class="masonry__block">
+      2 adipisicing elit. Itaque, porro ut assumenda id odit debitis amet voluptates eum iure ducimus odio adipisci nihil cumque illum. Eum dicta quisquam enim laboriosam!
+    </div>
+    <div class="masonry__block">
+      3 Lorem ipsum dolor sit amet consectetur, amet voluptates eum iure ducimus odio adipisci nihil cumque illum. Eum dicta quisquam enim laboriosam!
+    </div>
+    <div class="masonry__block">
+      4 Lorem ipsum dolor sit amet consectetur, laboriosam!
+    </div>
+    <div class="masonry__block">
+      5 Lorem ipsum dolor sit amet consectetur, id odit debitis amet voluptates eum iure ducimus odio adipisci nihil cumque illum. Eum dicta quisquam enim laboriosam!
+    </div>
+    <div class="masonry__block">
+      6 Lorem ipsum dolor sit amet consectetur, Itaque, porro ut assumenda id odit debitis amet voluptates eum iure ducimus odio adipisci nihil cumque illum. Eum dicta quisquam enim laboriosam!
+    </div>
+    <div class="masonry__block">
+      7 Lorem ipsum dolor sit amet consectetur, laboriosam! Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum ducimus consequuntur vel veritatis soluta aliquid beatae modi fugit nihil, ipsa, itaque non molestiae temporibus. Nesciunt ipsa beatae quisquam perferendis incidunt?
+    </div>
+    <div class="masonry__block">
+      8 Lorem ipsum dolor id odit debitis amet voluptates eum iure ducimus odio adipisci nihil cumque illum. Eum dicta quisquam enim laboriosam!
+    </div>
+    <div class="masonry__block">
+      9 Lorem ipsum dolor sit amet consectetur, Itaque, porro ut assumenda id odit debitis amet voluptates eum iure ducimus odio adipisci nihil cumque illum. Eum dicta quisquam enim laboriosam!
+    </div>
+  </div>
+<!-----------------------------------------------------Masonry-->
